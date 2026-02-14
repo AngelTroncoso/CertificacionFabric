@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "LAKEHOUSE_CODIGO_FACILITO"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "986d22af-49c2-95f7-4b14-1a3716c7b1ff"
+  }
+}
